@@ -104,7 +104,8 @@ p:last-child { margin-bottom: 0; }
 
 .page-head { padding: 64px 0 36px; }
 .page-head h1 { font-size: clamp(38px, 5vw, 52px); }
-.page-head .lede { max-width: 640px; margin-top: 16px; font-size: 17px; color: var(--muted); }
+.page-head .lede { max-width: 780px; margin-top: 16px; font-size: 17px; color: var(--muted); text-wrap: balance; }
+.page-head .lede a { white-space: nowrap; }
 
 .section { padding: 56px 0; border-top: 1px solid var(--rule); }
 .section-head {
